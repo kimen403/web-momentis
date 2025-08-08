@@ -1,3 +1,53 @@
+# Momentis - Invitation Business Landing Page
+
+A modern, responsive landing page for invitation business built with Next.js, Tailwind CSS, and advanced UI components.
+
+![Next.js](https://img.shields.io/badge/Next.js-15.4.6-black)
+![React](https://img.shields.io/badge/React-19.1.0-blue)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+## 🚀 Features
+
+- **Modern Design**: Clean, elegant design with glassmorphism effects
+- **Responsive**: Mobile-first design that works on all devices
+- **Performance Optimized**: Built with Next.js for optimal performance
+- **Interactive Components**: Smooth animations and parallax effects
+- **Contact Form**: Functional contact form with email integration
+- **SEO Optimized**: Built-in SEO optimization and sitemap
+- **Multi-language Ready**: Structure prepared for internationalization
+- **Advanced UI Components**:
+  - Animated Hero Section
+  - Parallax Background Effects
+  - Interactive FAQ Section
+  - Image Gallery with Lightbox
+  - Animated Statistics Counter
+  - Live Chat Widget
+  - Cookie Consent Banner
+  - Scroll Progress Indicator
+  - Loading Animations
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 15.4.6 (App Router)
+- **Frontend**: React 19.1.0
+- **Styling**: Tailwind CSS 4.0
+- **Email**: Nodemailer
+- **Deployment**: Vercel
+- **Language**: JavaScript (ES6+)
+- Multi-language (Bahasa Indonesia & English) dengan next-i18next
+- Form kontak terhubung ke backend API Next.js menggunakan Nodemailer
+- Clean architecture
+- Tailwind CSS
+
+## Pengembangan
+- Ikuti struktur folder di atas untuk menambah fitur baru
+- Gunakan komponen dan utilitas dari `shared` jika memungkinkan
+- Untuk menambah bahasa, edit konfigurasi next-i18next
+
+---
+
+Instruksi ini menjadi acuan pengembangan project.
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
